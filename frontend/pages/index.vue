@@ -2,32 +2,35 @@
   <div class="min-h-screen relative overflow-hidden">
     <!-- Animated Background -->
     <div class="fixed inset-0 -z-10">
-      <!-- Base gradient -->
-      <div class="absolute inset-0 bg-gradient-to-br from-purple-500 via-pink-500 to-blue-500"></div>
+      <!-- Base gradient - Tonos oscuros y fríos -->
+      <div class="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-900 to-zinc-950"></div>
       
-      <!-- Animated orbs -->
-      <div class="absolute top-0 left-0 w-96 h-96 bg-purple-400 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob"></div>
-      <div class="absolute top-0 right-0 w-96 h-96 bg-pink-400 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob animation-delay-2000"></div>
-      <div class="absolute bottom-0 left-1/2 w-96 h-96 bg-blue-400 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob animation-delay-4000"></div>
+      <!-- Grid pattern para aspecto más técnico -->
+      <div class="absolute inset-0 bg-grid-pattern opacity-10"></div>
+      
+      <!-- Animated orbs con tonos fríos -->
+      <div class="absolute top-0 left-0 w-96 h-96 bg-blue-950 rounded-full mix-blend-lighten filter blur-3xl opacity-30 animate-blob"></div>
+      <div class="absolute top-0 right-0 w-96 h-96 bg-slate-800 rounded-full mix-blend-lighten filter blur-3xl opacity-20 animate-blob animation-delay-2000"></div>
+      <div class="absolute bottom-0 left-1/2 w-96 h-96 bg-cyan-950 rounded-full mix-blend-lighten filter blur-3xl opacity-25 animate-blob animation-delay-4000"></div>
     </div>
 
     <div class="container mx-auto px-4 py-12">
       <!-- Header -->
       <header class="text-center mb-12">
-        <h1 class="text-6xl font-bold text-white mb-4 drop-shadow-2xl">
-          <span class="bg-clip-text text-transparent bg-gradient-to-r from-white via-purple-200 to-pink-200">
+        <h1 class="text-6xl font-bold text-white mb-4 drop-shadow-2xl tracking-tight">
+          <span class="bg-clip-text text-transparent bg-gradient-to-r from-slate-200 via-cyan-200 to-slate-300">
             Gestión de Personas
           </span>
         </h1>
-        <p class="text-white/80 text-xl">Sistema moderno con diseño glassmorphism</p>
+        <p class="text-slate-400 text-xl font-light tracking-wide">Sistema moderno con diseño glassmorphism</p>
       </header>
 
       <!-- Main Content -->
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-7xl mx-auto">
         <!-- Form Card -->
-        <div class="glass-card p-8 rounded-3xl backdrop-blur-xl bg-white/10 border border-white/20 shadow-2xl hover:shadow-purple-500/20 transition-all duration-500">
-          <h2 class="text-3xl font-bold text-white mb-6 flex items-center gap-3">
-            <span class="w-10 h-10 bg-gradient-to-br from-purple-400 to-pink-400 rounded-xl flex items-center justify-center">
+        <div class="glass-card p-8 rounded-lg backdrop-blur-xl bg-slate-900/40 border border-slate-700/50 shadow-2xl shadow-black/50 hover:border-cyan-500/30 transition-all duration-500">
+          <h2 class="text-3xl font-bold text-slate-100 mb-6 flex items-center gap-3">
+            <span class="w-10 h-10 bg-gradient-to-br from-cyan-600 to-blue-700 rounded-md flex items-center justify-center shadow-lg shadow-cyan-900/50">
               <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path>
               </svg>
@@ -37,35 +40,35 @@
 
           <form @submit.prevent="handleSubmit" class="space-y-6">
             <div class="form-group">
-              <label class="block text-white/90 font-semibold mb-2">Nombre</label>
+              <label class="block text-slate-300 font-semibold mb-2 tracking-wide text-sm uppercase">Nombre</label>
               <input
                 v-model="form.nombre"
                 type="text"
                 required
-                class="glass-input w-full px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-white/50 focus:outline-none focus:ring-2 focus:ring-purple-400 focus:border-transparent transition-all"
+                class="glass-input w-full px-4 py-3 rounded-md bg-slate-800/50 border border-slate-600/50 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500 transition-all"
                 placeholder="Ingrese el nombre"
               />
             </div>
 
             <div class="form-group">
-              <label class="block text-white/90 font-semibold mb-2">Edad</label>
+              <label class="block text-slate-300 font-semibold mb-2 tracking-wide text-sm uppercase">Edad</label>
               <input
                 v-model.number="form.edad"
                 type="number"
                 required
                 min="0"
-                class="glass-input w-full px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-white/50 focus:outline-none focus:ring-2 focus:ring-purple-400 focus:border-transparent transition-all"
+                class="glass-input w-full px-4 py-3 rounded-md bg-slate-800/50 border border-slate-600/50 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500 transition-all"
                 placeholder="Ingrese la edad"
               />
             </div>
 
             <div class="form-group">
-              <label class="block text-white/90 font-semibold mb-2">Email</label>
+              <label class="block text-slate-300 font-semibold mb-2 tracking-wide text-sm uppercase">Email</label>
               <input
                 v-model="form.email"
                 type="email"
                 required
-                class="glass-input w-full px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-white/50 focus:outline-none focus:ring-2 focus:ring-purple-400 focus:border-transparent transition-all"
+                class="glass-input w-full px-4 py-3 rounded-md bg-slate-800/50 border border-slate-600/50 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500 transition-all"
                 placeholder="correo@ejemplo.com"
               />
             </div>
@@ -73,7 +76,7 @@
             <div class="flex gap-3">
               <button
                 type="submit"
-                class="flex-1 glass-button px-6 py-3 rounded-xl bg-gradient-to-r from-purple-500 to-pink-500 text-white font-semibold hover:from-purple-600 hover:to-pink-600 focus:outline-none focus:ring-2 focus:ring-purple-400 transform hover:scale-105 transition-all duration-300 shadow-lg"
+                class="flex-1 glass-button px-6 py-3 rounded-md bg-gradient-to-r from-cyan-600 to-blue-700 text-white font-semibold hover:from-cyan-500 hover:to-blue-600 focus:outline-none focus:ring-2 focus:ring-cyan-400 transform hover:scale-[1.02] transition-all duration-300 shadow-lg shadow-cyan-900/50 border border-cyan-500/20"
               >
                 {{ editing ? 'Actualizar' : 'Crear' }}
               </button>
@@ -81,7 +84,7 @@
                 v-if="editing"
                 type="button"
                 @click="cancelEdit"
-                class="px-6 py-3 rounded-xl bg-white/10 border border-white/20 text-white font-semibold hover:bg-white/20 focus:outline-none focus:ring-2 focus:ring-white/50 transition-all duration-300"
+                class="px-6 py-3 rounded-md bg-slate-800/50 border border-slate-600/50 text-slate-300 font-semibold hover:bg-slate-700/50 hover:border-slate-500 focus:outline-none focus:ring-2 focus:ring-slate-500 transition-all duration-300"
               >
                 Cancelar
               </button>
@@ -90,56 +93,56 @@
         </div>
 
         <!-- List Card -->
-        <div class="glass-card p-8 rounded-3xl backdrop-blur-xl bg-white/10 border border-white/20 shadow-2xl hover:shadow-pink-500/20 transition-all duration-500">
+        <div class="glass-card p-8 rounded-lg backdrop-blur-xl bg-slate-900/40 border border-slate-700/50 shadow-2xl shadow-black/50 hover:border-cyan-500/30 transition-all duration-500">
           <div class="flex items-center justify-between mb-6">
-            <h2 class="text-3xl font-bold text-white flex items-center gap-3">
-              <span class="w-10 h-10 bg-gradient-to-br from-blue-400 to-purple-400 rounded-xl flex items-center justify-center">
-                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <h2 class="text-3xl font-bold text-slate-100 flex items-center gap-3">
+              <span class="w-10 h-10 bg-gradient-to-br from-slate-700 to-slate-800 rounded-md flex items-center justify-center shadow-lg border border-slate-600/50">
+                <svg class="w-6 h-6 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
                 </svg>
               </span>
               Lista de Personas
             </h2>
-            <span class="px-4 py-2 bg-white/20 rounded-full text-white font-semibold">
+            <span class="px-4 py-2 bg-slate-800/70 rounded-md text-cyan-400 font-semibold border border-slate-600/50 shadow-inner">
               {{ personas.length }}
             </span>
           </div>
 
           <div v-if="loading" class="text-center py-12">
-            <div class="inline-block animate-spin rounded-full h-12 w-12 border-4 border-white/30 border-t-white"></div>
-            <p class="text-white/70 mt-4">Cargando...</p>
+            <div class="inline-block animate-spin rounded-full h-12 w-12 border-4 border-slate-700 border-t-cyan-500"></div>
+            <p class="text-slate-400 mt-4 font-light">Cargando...</p>
           </div>
 
           <div v-else-if="personas.length === 0" class="text-center py-12">
-            <svg class="mx-auto h-16 w-16 text-white/30 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <svg class="mx-auto h-16 w-16 text-slate-600 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"></path>
             </svg>
-            <p class="text-white/70 text-lg">No hay personas registradas</p>
+            <p class="text-slate-400 text-lg font-light">No hay personas registradas</p>
           </div>
 
           <div v-else class="space-y-4 max-h-[600px] overflow-y-auto pr-2 custom-scrollbar">
             <div
               v-for="persona in personas"
               :key="persona._id"
-              class="glass-item p-5 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/30 transition-all duration-300 transform hover:scale-[1.02] group"
+              class="glass-item p-5 rounded-md bg-slate-800/30 border border-slate-700/40 hover:bg-slate-800/50 hover:border-cyan-500/30 transition-all duration-300 transform hover:translate-x-1 group"
             >
               <div class="flex items-start justify-between">
                 <div class="flex-1">
-                  <h3 class="text-xl font-bold text-white mb-2 group-hover:text-purple-200 transition-colors">
+                  <h3 class="text-xl font-bold text-slate-100 mb-2 group-hover:text-cyan-400 transition-colors tracking-tight">
                     {{ persona.nombre }}
                   </h3>
                   <div class="space-y-1">
-                    <p class="text-white/70 flex items-center gap-2">
-                      <span class="w-6 h-6 bg-purple-400/30 rounded-lg flex items-center justify-center">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <p class="text-slate-400 flex items-center gap-2 text-sm">
+                      <span class="w-6 h-6 bg-slate-700/50 rounded flex items-center justify-center border border-slate-600/30">
+                        <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
                         </svg>
                       </span>
                       {{ persona.edad }} años
                     </p>
-                    <p class="text-white/70 flex items-center gap-2">
-                      <span class="w-6 h-6 bg-pink-400/30 rounded-lg flex items-center justify-center">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <p class="text-slate-400 flex items-center gap-2 text-sm">
+                      <span class="w-6 h-6 bg-slate-700/50 rounded flex items-center justify-center border border-slate-600/30">
+                        <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
                         </svg>
                       </span>
@@ -151,7 +154,7 @@
                 <div class="flex gap-2 ml-4">
                   <button
                     @click="editPersona(persona)"
-                    class="p-2.5 rounded-xl bg-blue-500/20 hover:bg-blue-500 text-blue-200 hover:text-white border border-blue-400/30 hover:border-blue-400 transition-all duration-300 transform hover:scale-110"
+                    class="p-2.5 rounded-md bg-cyan-900/30 hover:bg-cyan-700 text-cyan-400 hover:text-white border border-cyan-700/50 hover:border-cyan-500 transition-all duration-300 transform hover:scale-105"
                     title="Editar"
                   >
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -160,7 +163,7 @@
                   </button>
                   <button
                     @click="deletePersona(persona._id)"
-                    class="p-2.5 rounded-xl bg-red-500/20 hover:bg-red-500 text-red-200 hover:text-white border border-red-400/30 hover:border-red-400 transition-all duration-300 transform hover:scale-110"
+                    class="p-2.5 rounded-md bg-red-950/40 hover:bg-red-800 text-red-400 hover:text-white border border-red-800/50 hover:border-red-600 transition-all duration-300 transform hover:scale-105"
                     title="Eliminar"
                   >
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -176,17 +179,17 @@
 
       <!-- Footer Stats -->
       <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
-        <div class="glass-card p-6 rounded-2xl backdrop-blur-xl bg-white/10 border border-white/20 text-center transform hover:scale-105 transition-all duration-300">
-          <div class="text-4xl font-bold text-white mb-2">{{ personas.length }}</div>
-          <div class="text-white/70">Personas Registradas</div>
+        <div class="glass-card p-6 rounded-lg backdrop-blur-xl bg-slate-900/40 border border-slate-700/50 text-center transform hover:scale-[1.02] transition-all duration-300 shadow-xl shadow-black/50 hover:border-cyan-500/30">
+          <div class="text-4xl font-bold text-cyan-400 mb-2 tracking-tight">{{ personas.length }}</div>
+          <div class="text-slate-400 text-sm uppercase tracking-wider font-light">Personas Registradas</div>
         </div>
-        <div class="glass-card p-6 rounded-2xl backdrop-blur-xl bg-white/10 border border-white/20 text-center transform hover:scale-105 transition-all duration-300">
-          <div class="text-4xl font-bold text-white mb-2">{{ averageAge }}</div>
-          <div class="text-white/70">Edad Promedio</div>
+        <div class="glass-card p-6 rounded-lg backdrop-blur-xl bg-slate-900/40 border border-slate-700/50 text-center transform hover:scale-[1.02] transition-all duration-300 shadow-xl shadow-black/50 hover:border-cyan-500/30">
+          <div class="text-4xl font-bold text-cyan-400 mb-2 tracking-tight">{{ averageAge }}</div>
+          <div class="text-slate-400 text-sm uppercase tracking-wider font-light">Edad Promedio</div>
         </div>
-        <div class="glass-card p-6 rounded-2xl backdrop-blur-xl bg-white/10 border border-white/20 text-center transform hover:scale-105 transition-all duration-300">
-          <div class="text-4xl font-bold text-white mb-2">{{ youngestAge }} - {{ oldestAge }}</div>
-          <div class="text-white/70">Rango de Edad</div>
+        <div class="glass-card p-6 rounded-lg backdrop-blur-xl bg-slate-900/40 border border-slate-700/50 text-center transform hover:scale-[1.02] transition-all duration-300 shadow-xl shadow-black/50 hover:border-cyan-500/30">
+          <div class="text-4xl font-bold text-cyan-400 mb-2 tracking-tight">{{ youngestAge }} - {{ oldestAge }}</div>
+          <div class="text-slate-400 text-sm uppercase tracking-wider font-light">Rango de Edad</div>
         </div>
       </div>
     </div>
@@ -343,31 +346,38 @@ onMounted(() => {
   animation-delay: 4s;
 }
 
+.bg-grid-pattern {
+  background-image: 
+    linear-gradient(to right, rgba(148, 163, 184, 0.1) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.1) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
 .glass-card {
-  backdrop-filter: blur(16px) saturate(180%);
-  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  backdrop-filter: blur(16px) saturate(120%);
+  -webkit-backdrop-filter: blur(16px) saturate(120%);
 }
 
 .glass-input:focus {
-  background: rgba(255, 255, 255, 0.15);
-  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  background: rgba(30, 41, 59, 0.6);
+  box-shadow: 0 0 0 3px rgba(6, 182, 212, 0.1);
 }
 
 .custom-scrollbar::-webkit-scrollbar {
-  width: 8px;
+  width: 6px;
 }
 
 .custom-scrollbar::-webkit-scrollbar-track {
-  background: rgba(255, 255, 255, 0.1);
-  border-radius: 10px;
+  background: rgba(30, 41, 59, 0.3);
+  border-radius: 3px;
 }
 
 .custom-scrollbar::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.3);
-  border-radius: 10px;
+  background: rgba(6, 182, 212, 0.3);
+  border-radius: 3px;
 }
 
 .custom-scrollbar::-webkit-scrollbar-thumb:hover {
-  background: rgba(255, 255, 255, 0.5);
+  background: rgba(6, 182, 212, 0.5);
 }
 </style>
