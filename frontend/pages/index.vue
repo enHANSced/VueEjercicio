@@ -93,8 +93,8 @@
         </div>
 
         <!-- List Card -->
-        <div class="glass-card p-8 rounded-lg backdrop-blur-xl bg-slate-900/40 border border-slate-700/50 shadow-2xl shadow-black/50 hover:border-cyan-500/30 transition-all duration-500">
-          <div class="flex items-center justify-between mb-6">
+        <div class="glass-card p-8 rounded-lg backdrop-blur-xl bg-slate-900/40 border border-slate-700/50 shadow-2xl shadow-black/50 hover:border-cyan-500/30 transition-all duration-500 flex flex-col h-[600px]">
+          <div class="flex items-center justify-between mb-6 flex-shrink-0">
             <h2 class="text-3xl font-bold text-slate-100 flex items-center gap-3">
               <span class="w-10 h-10 bg-gradient-to-br from-slate-700 to-slate-800 rounded-md flex items-center justify-center shadow-lg border border-slate-600/50">
                 <svg class="w-6 h-6 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -108,19 +108,19 @@
             </span>
           </div>
 
-          <div v-if="loading" class="text-center py-12">
+          <div v-if="loading" class="text-center py-12 flex-1 flex items-center justify-center flex-col">
             <div class="inline-block animate-spin rounded-full h-12 w-12 border-4 border-slate-700 border-t-cyan-500"></div>
             <p class="text-slate-400 mt-4 font-light">Cargando...</p>
           </div>
 
-          <div v-else-if="personas.length === 0" class="text-center py-12">
+          <div v-else-if="personas.length === 0" class="text-center py-12 flex-1 flex items-center justify-center flex-col">
             <svg class="mx-auto h-16 w-16 text-slate-600 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"></path>
             </svg>
             <p class="text-slate-400 text-lg font-light">No hay personas registradas</p>
           </div>
 
-          <div v-else class="space-y-4 max-h-[600px] overflow-y-auto pr-2 custom-scrollbar">
+          <div v-else class="space-y-4 overflow-y-auto pr-2 custom-scrollbar flex-1">
             <div
               v-for="persona in personas"
               :key="persona._id"
