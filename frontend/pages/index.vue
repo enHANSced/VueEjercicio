@@ -93,7 +93,7 @@
         </div>
 
         <!-- List Card -->
-        <div class="glass-card p-8 rounded-lg backdrop-blur-xl bg-slate-900/40 border border-slate-700/50 shadow-2xl shadow-black/50 hover:border-cyan-500/30 transition-all duration-500 flex flex-col h-[600px]">
+        <div class="glass-card p-8 rounded-lg backdrop-blur-xl bg-slate-900/40 border border-slate-700/50 shadow-2xl shadow-black/50 hover:border-cyan-500/30 transition-all duration-500 flex flex-col h-[500px]">
           <div class="flex items-center justify-between mb-6 flex-shrink-0">
             <h2 class="text-3xl font-bold text-slate-100 flex items-center gap-3">
               <span class="w-10 h-10 bg-gradient-to-br from-slate-700 to-slate-800 rounded-md flex items-center justify-center shadow-lg border border-slate-600/50">
